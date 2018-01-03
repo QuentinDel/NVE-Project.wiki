@@ -7,3 +7,4 @@
 ## Put colors for goals
 ## Chat
 ## Ball spinning
+## Sequence number consideration
