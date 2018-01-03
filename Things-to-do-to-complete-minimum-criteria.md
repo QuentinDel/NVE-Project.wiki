@@ -6,4 +6,4 @@
 ## Something that happens automatically
 ## Put colors for goals
 ## Chat
-## Thread Game server
+## Ball spinning
